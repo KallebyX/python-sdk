@@ -188,8 +188,9 @@
     },
     {
       "source": "escape hatch",
-      "target": "saída de emergência",
-      "note": "The API-design metaphor for the lower-level mechanism you drop to when the convenience layer is in the way (`client.session`, `add_request_handler()`, the low-level `Server`). Feminine: a saída de emergência / as saídas de emergência. Pinned so every page uses one rendering; válvula de escape is the open alternative. Provisional pending native review."
+      "target": "válvula de escape",
+      "note": "The API-design metaphor for the lower-level mechanism you drop to when the convenience layer is in the way (`client.session`, `add_request_handler()`, the low-level `Server`). Feminine: a válvula de escape / as válvulas de escape. This is the established Brazilian software idiom; saída de emergência is a fire exit, not an API. Native review.",
+      "avoid": ["saída de emergência"]
     },
     {
       "source": "type hint",
@@ -205,6 +206,64 @@
       "source": "First steps",
       "target": "Primeiros passos",
       "note": "The tutorial page inside the \"Get started\" section; never reuse this rendering for the section itself (see that entry). Provisional pending native review."
+    },
+    {
+      "source": "advertise (a capability, support, a schema, metadata)",
+      "target": "declarar",
+      "note": "Declaring what is supported or available, not announcing a launch: \"the server advertises the extension\" → o servidor declara suporte à extensão; \"a schema advertised but never applied\" → um schema declarado, mas nunca aplicado; \"advertises no change notifications\" → não declara suporte a notificações de mudança. Where a value is only listed in metadata, say so plainly: \"the metadata advertises `client_id_metadata_document_supported: true`\" → nos metadados consta `client_id_metadata_document_supported: true`. The `advertise()` function is code and stays Latin. Not anunciar, which in Brazilian Portuguese reads as announcing a feature or a product launch. Native review."
+    },
+    {
+      "source": "claim (a method, a result type)",
+      "target": "assumir",
+      "note": "Taking over handling of a method or a `tools/call` result type: \"One method you cannot claim\" → um método que você não pode assumir; \"claim a type, meaning your extension handles it\" → assumir um tipo, ou seja, a sua extensão passa a tratar dele. The extension API names `claims()`, `ResultClaim`, `ClaimContext` and `allow_claimed` stay Latin in code font. Claims in a token (JWT or OAuth) are a different term and stay in English, as Brazilian OAuth writing has it: os claims do token. Not reivindicar, which is claiming a right, a refund or ownership. Native review.",
+      "avoid": ["reivindicar um método", "reivindicar um tipo"]
+    },
+    {
+      "source": "stamp (identity stamp, to stamp)",
+      "target": "identificação",
+      "note": "The `serverInfo` entry the SDK adds under `_meta` on 2026-07-28 results: \"the server's identity stamp\" → a identificação do servidor, or, where the block itself is meant, o bloco `_meta` com a identificação do servidor — one rendering wherever the identity stamp is meant. Any other `_meta` stamp names its key instead: \"the `_meta.ui.resourceUri` stamp\" → o valor de `_meta.ui.resourceUri`. The verb is plain inclusion: \"stamped on every frame\" → incluído em cada frame. Not carimbo: in Brazilian Portuguese that is a rubber stamp, and its one technical use here is carimbo de tempo for a timestamp, a different term. Native review.",
+      "avoid": ["carimbo de identidade"]
+    },
+    {
+      "source": "envelope (the `_meta` envelope, the whole envelope)",
+      "target": "bloco",
+      "note": "Where the English names `_meta`: \"the `_meta` envelope\" → o bloco `_meta`, matching \"the `_meta` block\" elsewhere in the source. Without `_meta` in the English, do not add the code span: \"the whole envelope is yours\" → a mensagem de resultado inteira é sua. The cryptography senses are different terms: a \"sealed envelope\" (the multi-round-trip request-state token) is um token selado, and \"envelope encryption\" stays criptografia de envelope, the established Brazilian rendering. Native review.",
+      "avoid": ["envelope inteiro"]
+    },
+    {
+      "source": "serve (a method, a request, a tool, a resource, a client, over HTTP)",
+      "target": "atender",
+      "note": "Render by what is served: a request or a client → atender (\"serves legacy clients\" → atende clientes da geração anterior); a method → tratar (\"serves any method\" → trata qualquer método); a tool, resource or file → disponibilizar or expor (\"you serve a tool\" → você disponibiliza uma ferramenta; \"served as `text/html`\" → entregue como `text/html`); a server or app over a transport → executar (\"Serve it over HTTP\" → execute-o via HTTP; \"serve `server.py` with uvicorn\" → suba o `server.py` com o uvicorn, never sirva); a result from a cache → retornado do cache. Servir on its own reads as serving food or a customer at a counter. Native review."
+    },
+    {
+      "source": "deprecated",
+      "target": "descontinuado",
+      "note": "Feminine descontinuada, agreeing with the noun: a chave plana descontinuada, funcionalidades descontinuadas, o par descontinuado. This pins the rendering the generated pages already use almost everywhere. Not depreciado, which in Brazilian Portuguese is a depreciated asset or something belittled, and not obsoleto, which is reserved for a cache entry past its TTL (see \"stale\"). Native review.",
+      "avoid": ["depreciado", "depreciada"]
+    },
+    {
+      "source": "stale (a cache entry, a result past its TTL)",
+      "target": "expirado",
+      "note": "Cache freshness is validity, not obsolescence: \"immediately stale\" → expirado imediatamente; \"five seconds of freshness\" → validade de cinco segundos; a fresh entry is uma entrada válida (dentro do TTL), a stale one uma entrada expirada (fora do TTL). Not obsoleto, which says the thing itself is outdated technology, and not frescor, which is for food and air. Native review.",
+      "avoid": ["obsoleto imediatamente", "segundos de frescor"]
+    },
+    {
+      "source": "on the wire (wire format, wire key, wire types)",
+      "target": "no protocolo",
+      "note": "What actually travels between client and server: \"on the wire\" → no protocolo or, where the traffic itself is meant, na transmissão; \"the wire key\" → o nome no protocolo; \"the wire types\" → os tipos do protocolo; \"it crosses the wire\" → ele trafega pela rede. Not no fio: fio is a cable, and Brazilian developers do not put JSON on one. Native review.",
+      "avoid": ["no fio", "pelo fio"]
+    },
+    {
+      "source": "era (2026-era, handshake-era, era-neutral, the era rules)",
+      "target": "geração",
+      "note": "A protocol generation, not a historical age: \"a 2026-era result\" → um resultado da geração 2026-07-28, or simply no protocolo 2026-07-28; \"handshake-era connections\" → conexões da geração com handshake; \"era-neutral\" → funciona nas duas gerações; \"the era rules\" → as regras de cada geração. Where the revision string is already in the sentence, prefer it to the noun. Native review.",
+      "avoid": ["era 2026", "regras de era", "quanto à era"]
+    },
+    {
+      "source": "opt in (opt into an extension, opt-in)",
+      "target": "ativar explicitamente",
+      "note": "Turning something on by passing it explicitly: \"`MCPServer(extensions=[apps])`: opt in\" → você ativa a extensão explicitamente; \"opt into an older draft\" → optar por um draft mais antigo is the one place optar fits, because there a choice between versions is meant. Not optar por participar, which reads as joining a programme or an event. Native review.",
+      "avoid": ["opta por participar", "optar por participar"]
     }
   ]
 }

@@ -99,6 +99,18 @@ recasting.
   answers **only** requests addressed to localhost." → Por padrão, o app
   responde **apenas** a requisições endereçadas ao localhost — not a calqued
   fora da caixa.
+- Figurative phrases become the plain fact they stand for: "a tool with a
+  face" → uma ferramenta com tela (not com rosto, not com cara);
+  "fire-and-forget notifications" → notificações sem esperar resposta;
+  "a quiet log" → um log sem ruído; "after that it is quiet" → depois disso
+  não há mais tráfego de descoberta (not ele fica quieto, which personifies
+  the client); "in increasing order of how much you should hesitate" → do
+  menor para o maior impacto.
+- The source's "honest" asides ("Two honest differences", "One honest
+  caveat", "to be honest") introduce a limitation, not a confession: write
+  duas diferenças, uma ressalva, na prática. Never diferenças honestas or
+  sinceramente. Used as an adjective, "honest" means correct or explicit:
+  "the honest configuration" → a configuração correta.
 - Culture-bound references (US sports, TV shows, holidays) → the plain
   meaning.
 - Emoji: keep the source's rare, deliberately placed emoji exactly where they
@@ -182,9 +194,13 @@ section only fixes the conventions the glossary assumes:
 
 ## 6. Provisional note
 
-The register, voice and terminology decisions above, and every entry in
-`glossary.json`, are provisional pending review by native Brazilian
-Portuguese-speaking readers. To propose a change, edit this file or
+A native Brazilian Portuguese speaker checked the generated pages against
+the English for terminology the glossary did not pin yet. That
+review added the figurative-phrase and "honest" rules in §3, changed
+"escape hatch" to válvula de escape, and added the glossary entries marked
+"Native review" (advertise, claim, stamp, envelope, serve, deprecated,
+stale, on the wire, era, opt in). Every other decision is still provisional
+pending further native review. To propose a change, edit this file or
 `glossary.json` in a pull request — ideally with a short good/bad example when
 the change is about phrasing; never edit the generated `pages/` or
 `notices.md` next to this file. The tool cannot tell a hand edit from its own
